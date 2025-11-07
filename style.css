@@ -1,0 +1,118 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:rgb(252, 249, 249);
+}
+.box{
+    margin: 0% 20%;
+}
+header,nav,footer{
+    text-align: center;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.842);
+}
+header,a,button,footer{
+    color: rgba(255, 255, 255, 0.842);
+}
+header,.form{
+    padding: 18px;
+}
+h1{
+    margin-bottom: 15px;
+}
+header p{
+    margin-bottom: 22px;
+}
+nav{
+    background-color: rgba(0, 0, 0, 0.756);
+    padding: 9px 9px;
+}
+a{
+  text-decoration: none;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+.welcome,.about,.services,.account-types{
+    border: inset rgba(168, 164, 164, 0.388) 1px;
+    margin: 15px 0px;
+    background-color: white;
+    color: rgba(0, 0, 0, 0.756);
+}
+.welcome,.about,.services,.account-types,.account,.contact,.form,.login{
+    border-radius: 10px;
+}
+.welcome,.about,.services,.account-types,.contact,.login{
+    background-color: white;
+}
+.welcome,.about,.services,.account-types,.login{
+   padding: 20px;
+}
+.account,.form{
+    border: unset rgb(179, 174, 174) 1px;
+}
+.account{
+    float: left;
+    width: 260px;
+    height: 70px;
+    margin-left: 9px;
+    margin-right: 9px;
+    margin-top: 10px;
+    padding: 16px 5px;
+    background-color:whitesmoke;
+}
+.contact{
+    clear: both;
+    border: groove rgb(179, 174, 174) 1px;
+    padding: 15px;
+    color: rgba(0, 0, 0, 0.756);
+}
+.form{
+    background-color: rgb(249, 245, 245);
+    margin-top: 2%;
+    margin-left: 32%;
+    margin-right: 32%;
+}
+input,button{
+     font-size:x-small;
+     border-radius: 2px;
+}
+input{
+    width: 95%;
+    padding: 7px;
+    border: groove rgb(217, 213, 213) 1px;
+    margin-bottom: 35px;
+}
+.login{
+    border: groove rgb(179, 174, 174) 1px;
+    margin: 15px 0px;
+    color: rgba(0, 0, 0, 0.756);
+}
+button{
+    background-color: rgba(0, 0, 0, 0.765);
+     width: 100%;
+     padding: 6px;
+
+}
+.account-types{
+    padding-bottom: 140px;
+}
+p,li,a{
+    font-size: small;
+}
+footer{
+    background-color:rgba(0, 0, 0, 0.801);
+    font-size: smaller;
+    padding: 17px;
+    margin-top: 70px;
+    margin-bottom: 85px;
+}
+.account p{
+    margin-left:8px;
+    margin-right: 6px;
+    margin-top: 13px;
+    color: gray;
+}
